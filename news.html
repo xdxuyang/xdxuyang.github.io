@@ -1,0 +1,7 @@
+---
+layout: academic
+title: News
+nav: news
+---
+<header class="page-heading"><p class="eyebrow muted">UPDATES / NEWS</p><h1>News<span class="accent">.</span></h1><p>Recent publications, milestones, and updates.</p></header>
+<div class="news-list news-archive">{% for item in site.data.news %}<div class="news-row"><time>{{ item.date }}</time><p>{{ item.text }}</p><span aria-hidden="true">↗</span></div>{% endfor %}</div>

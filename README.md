@@ -1,37 +1,15 @@
-dbyll
-=====
+# Xu Yang's academic homepage
 
-Open source stylish, minimalistic theme for jekyll.  
-Demo: http://dbtek.github.io/dbyll/
+A Jekyll site for GitHub Pages. The homepage provides a short introduction and recent news; publications, news, and service have dedicated pages.
 
-## New
-- Dbyll for Ghost is now available. Get it [here](https://github.com/dbtek/dbyll-ghost) now.
-- :new: Check out [Paper](https://github.com/dbtek/paper), new Material Design Jekyll theme.
+## Update content
 
-### Features
-- Responsive layout.
-- Supports tags and categories.
-- Social profile and bio of author.
-- Bootstrap based.
-- Glyphicon and Font-Awesome Icons.
-- Pagination.
-- Syntax highlighting with pygments.
-- Disqus comments.
-- :new: Custom sidebar background image.
+- `_data/news.yml`: news entries, newest first. Each item has `date` and `text` fields.
+- `_data/publications.yml`: three lists, `review`, `journals`, and `conferences`. Each entry is an HTML string. Move a paper from `review` to the appropriate published list when it appears in a journal or proceedings.
+- `index.html`: biography, research interests, and profile links.
+- `service.html`: academic service.
+- `_layouts/academic.html` and `assets/css/academic.css`: shared layout and visual style.
 
+The data files use JSON syntax, which is valid YAML. Preprints without a confirmed publication are listed under Under Review; verify their actual status before publishing. Some Scholar records abbreviate long author lists and should be checked against the paper.
 
-### Download
-* [Download dbyll](https://github.com/dbtek/dbyll/archive/master.zip)
-
-### Install
-- You need to have [ruby](https://www.ruby-lang.org/en/documentation/installation/) installed in your system.
-- Install bundler which helps in specifying and installing dependencies of any Ruby project. ```gem install bundler```
-- Go to the root of the repo and run this - ```bundle install```
-- Then - ```bundle exec jekyll serve```
-
-### Screenshots
-![dbyll-screenshot](assets/media/dbyll-ss.png)
-
-### License
-- [MIT](http://opensource.org/licenses/MIT)
-
+To preview with Ruby and Bundler installed, run `bundle install` and `bundle exec jekyll serve`, then open the local address shown by Jekyll. GitHub Pages builds the site after changes are pushed to the publishing branch.
