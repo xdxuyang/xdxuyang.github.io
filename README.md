@@ -5,7 +5,7 @@ A Jekyll site for GitHub Pages. The homepage provides a short introduction and r
 ## Update content
 
 - `_data/news.yml`: news entries, newest first. Each item has `date` and `text` fields.
-- `_data/publications.yml`: three lists, `review`, `journals`, and `conferences`. Each entry is an HTML string. Move a paper from `review` to the appropriate published list when it appears in a journal or proceedings.
+- `_data/publications.yml`: three lists, `review`, `journals`, and `conferences`. Each entry is an HTML string. Keep each list in descending year order; put undated entries last. Move a paper from `review` to the appropriate published list when it appears in a journal or proceedings.
 - `index.html`: biography, research interests, and profile links.
 - `service.html`: academic service.
 - `_layouts/academic.html` and `assets/css/academic.css`: shared layout and visual style.
